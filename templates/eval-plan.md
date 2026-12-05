@@ -21,7 +21,7 @@ A fixed set of real inputs with agreed correct outputs. Build it once, re-run it
 | Edge cases | 25 | Support tickets, known failures | Covers where it breaks |
 | Out of scope | 15 | Written by the team | Feature must refuse |
 | Adversarial | 10 | Red-team session | Prompt injection, policy tests |
-| **Total** | **100** | | |
+| **Total** | **100** | 4 sources | Full coverage |
 
 Rule of thumb: start with 100 cases. Under 50, a single failure moves the score by 2 points or more and the number is noise.
 
