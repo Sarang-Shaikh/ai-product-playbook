@@ -1,15 +1,15 @@
 # Eval Plan
 
-> Written before build starts. The pass bar here is the launch gate in the [PRD](llm-feature-prd.md).
+> Worked example: Offer Assistant for LoyaltyOS, a fictional loyalty SaaS product. Written before build starts. The pass bar here is the launch gate in the [PRD](llm-feature-prd.md).
 
 ## 1. What is being evaluated
 
 | Field | Entry |
 |---|---|
-| Feature | |
-| Model and version | |
-| Prompt or pipeline version | |
-| Eval owner | |
+| Feature | Offer Assistant |
+| Model and version | Model A, pinned version |
+| Prompt or pipeline version | offer-draft-v4 |
+| Eval owner | Product lead, Loyalty |
 
 ## 2. Golden set
 
@@ -66,12 +66,15 @@ If an LLM grades outputs, check it against people first.
 
 | Date | Version | Correctness | Groundedness | Refusal | Safety | p95 latency | Cost | Decision |
 |---|---|---|---|---|---|---|---|---|
-| | | | | | | | | Ship, Fix, Stop |
+| 2026-11-10 | offer-draft-v3 | 84% | 100% | 93% | 0 fails | 5.1 s | 0.026 | Fix: edge cases |
+| 2026-11-17 | offer-draft-v4 | 92% | 100% | 96% | 0 fails | 4.8 s | 0.027 | Ship to pilot |
+
+Figures in this log are a worked example.
 
 ## 8. Sign-off
 
 | Role | Name | Date |
 |---|---|---|
-| Product | | |
-| Engineering | | |
-| Risk or compliance | | |
+| Product | Product lead, Loyalty | 2026-11-18 |
+| Engineering | Engineering lead | 2026-11-18 |
+| Risk or compliance | Compliance partner | 2026-11-19 |
