@@ -4,7 +4,7 @@
 ![Templates](https://img.shields.io/badge/templates-4-2563EB?style=flat-square)
 ![Use](https://img.shields.io/badge/use-free%20to%20adapt-475569?style=flat-square)
 
-Working templates for product managers and business analysts who ship AI and LLM features. Each one is short, opinionated and ready to copy.
+Working templates for product managers and business analysts who ship AI and LLM features. Each one is short, opinionated and filled with a worked example for a fictional product, so you can see what good looks like before replacing it with your own.
 
 ## Why this exists
 
@@ -30,12 +30,12 @@ Most AI features fail in the gap between a demo and a product. The demo works on
 ## How to use
 
 1. Copy the template you need into your own repo or doc tool.
-2. Fill every table. An empty cell is an open risk, so write TBD and an owner.
+2. Replace the worked example with your own entries. An empty cell is an open risk, so write TBD and an owner.
 3. Review the eval plan with engineering before any build starts.
 
 ## Related
 
-- [ba-systems-toolkit](https://github.com/Sarang-Shaikh/ba-systems-toolkit): requirements, integration mapping and UAT templates
+- [ba-systems-toolkit](https://github.com/Sarang-Shaikh/ba-systems-toolkit): 9 eval resources (eval sets, test cases, judge rubrics, RAG and agent evals, red team checklist) plus requirements, integration, automation and UAT templates
 - [case-studies](https://github.com/Sarang-Shaikh/case-studies): where these ideas were applied
 
 ## Author
