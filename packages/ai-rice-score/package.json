@@ -1,0 +1,21 @@
+{
+  "name": "@sarang-shaikh/ai-rice-score",
+  "version": "1.0.0",
+  "description": "AI-adjusted RICE scoring for prioritising AI and LLM feature ideas",
+  "main": "index.js",
+  "files": ["index.js", "README.md"],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["rice", "prioritisation", "product-management", "ai", "llm"],
+  "author": "Sarang Shaikh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarang-Shaikh/ai-product-playbook.git",
+    "directory": "packages/ai-rice-score"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
