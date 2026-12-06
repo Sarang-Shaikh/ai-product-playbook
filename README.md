@@ -1,5 +1,6 @@
 # :robot: AI Product Playbook
 
+[![Docs check](https://github.com/Sarang-Shaikh/ai-product-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/ai-product-playbook/actions/workflows/docs-check.yml)
 ![Status](https://img.shields.io/badge/status-active-0F766E?style=flat-square)
 ![Templates](https://img.shields.io/badge/templates-4-2563EB?style=flat-square)
 ![Use](https://img.shields.io/badge/use-free%20to%20adapt-475569?style=flat-square)
