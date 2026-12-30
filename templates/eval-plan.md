@@ -78,3 +78,5 @@ Figures in this log are a worked example.
 | Product | Product lead, Loyalty | 2026-11-18 |
 | Engineering | Engineering lead | 2026-11-18 |
 | Risk or compliance | Compliance partner | 2026-11-19 |
+
+Sign-off here covers the eval results only. The full go or no-go call, with guardrails, monitoring, rollback and support, is in the [launch readiness checklist](launch-readiness-checklist.md).
