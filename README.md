@@ -2,7 +2,7 @@
 
 [![Docs check](https://github.com/Sarang-Shaikh/ai-product-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/ai-product-playbook/actions/workflows/docs-check.yml)
 ![Status](https://img.shields.io/badge/status-active-0F766E?style=flat-square)
-![Templates](https://img.shields.io/badge/templates-4-2563EB?style=flat-square)
+![Templates](https://img.shields.io/badge/templates-5-2563EB?style=flat-square)
 ![Use](https://img.shields.io/badge/use-free%20to%20adapt-475569?style=flat-square)
 
 Working templates for product managers and business analysts who ship AI and LLM features. Each one is short, opinionated and filled with a worked example for a fictional product, so you can see what good looks like before replacing it with your own.
@@ -18,6 +18,7 @@ Most AI features fail in the gap between a demo and a product. The demo works on
 | :page_facing_up: [LLM feature PRD](templates/llm-feature-prd.md) | You are scoping a new AI feature | 60 to 90 min |
 | :test_tube: [Eval plan](templates/eval-plan.md) | You need a pass or fail bar before launch | 45 min |
 | :shield: [AI risk register](templates/ai-risk-register.md) | You need to show what can go wrong and who owns it | 30 min |
+| :white_check_mark: [Launch readiness checklist](templates/launch-readiness-checklist.md) | You need a go or no-go call with an owner and evidence for each check | 30 min |
 | :abacus: [Prioritisation scorecard](frameworks/prioritisation-scorecard.md) | You have more AI ideas than capacity | 20 min per idea |
 
 ## Principles
